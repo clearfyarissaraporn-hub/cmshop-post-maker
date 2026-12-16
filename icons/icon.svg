@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE57A"/><stop offset="1" stop-color="#FFC21F"/></linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <circle cx="90" cy="80" r="46" fill="#fff" opacity=".28"/>
+  <circle cx="440" cy="430" r="60" fill="#fff" opacity=".2"/>
+  <!-- sparkles -->
+  <path d="M96 292l8 20 20 8-20 8-8 20-8-20-20-8 20-8z" fill="#fff"/>
+  <path d="M432 96l6 15 15 6-15 6-6 15-6-15-15-6 15-6z" fill="#fff"/>
+  <!-- lipstick -->
+  <g stroke="#1D2A33" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <rect x="228" y="118" width="46" height="62" rx="10" fill="#E8556F"/>
+    <path d="M228 118 l12 -34 q10 -10 22 0 l12 34z" fill="#FF8FA3"/>
+    <!-- milk bottle -->
+    <rect x="318" y="150" width="58" height="56" rx="12" fill="#CFEFFF"/>
+    <rect x="330" y="112" width="34" height="42" rx="8" fill="#fff"/>
+    <rect x="326" y="100" width="42" height="18" rx="8" fill="#FF8FA3"/>
+  </g>
+  <!-- cart handle -->
+  <path d="M78 150 H138 L172 318" fill="none" stroke="#1D2A33" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- basket -->
+  <path d="M150 188 H428 L398 316 Q393 340 370 340 H214 Q194 340 188 320 Z" fill="#fff" stroke="#1D2A33" stroke-width="16" stroke-linejoin="round"/>
+  <!-- basket lines -->
+  <path d="M176 218 H408" stroke="#FFE57A" stroke-width="10" stroke-linecap="round" opacity=".0"/>
+  <!-- face -->
+  <ellipse cx="256" cy="262" rx="13" ry="16" fill="#1D2A33"/>
+  <ellipse cx="338" cy="262" rx="13" ry="16" fill="#1D2A33"/>
+  <circle cx="261" cy="256" r="5" fill="#fff"/><circle cx="343" cy="256" r="5" fill="#fff"/>
+  <ellipse cx="228" cy="292" rx="22" ry="13" fill="#FF8FA3" opacity=".85"/>
+  <ellipse cx="366" cy="292" rx="22" ry="13" fill="#FF8FA3" opacity=".85"/>
+  <path d="M278 288 Q297 314 316 288" fill="none" stroke="#1D2A33" stroke-width="9" stroke-linecap="round"/>
+  <!-- wheels -->
+  <circle cx="236" cy="390" r="30" fill="#1D2A33"/><circle cx="236" cy="390" r="11" fill="#FFE57A"/>
+  <circle cx="352" cy="390" r="30" fill="#1D2A33"/><circle cx="352" cy="390" r="11" fill="#FFE57A"/>
+  <!-- heart -->
+  <path d="M410 140 c-14 -20 -42 -4 -26 18 l26 24 26 -24 c16 -22 -12 -38 -26 -18z" transform="translate(-250 -50) scale(.8)" fill="#E91E63" stroke="#1D2A33" stroke-width="10" stroke-linejoin="round"/>
+</svg>

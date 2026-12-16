@@ -1,0 +1,17 @@
+{
+  "name": "CM Shop ทำโพสต์สินค้า",
+  "short_name": "CM Shop",
+  "description": "ทำรูปโพสต์สินค้าร้าน CM Shop ใช้ฟรี",
+  "lang": "th",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFF8DC",
+  "theme_color": "#FFD23F",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
